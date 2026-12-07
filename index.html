@@ -1,0 +1,2323 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>م. محمد سعد الأكلبي | مهندس تخطيط عمراني وإقليمي</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    /* ==================== THEME TOKENS ==================== */
+    :root,
+    [data-theme="dark"] {
+      --bg-deep: #050E0B;
+      --bg-surface: #0A1914;
+      --bg-card: rgba(13, 31, 25, 0.74);
+      --bg-card-hover: rgba(18, 43, 35, 0.9);
+      --bg-nav-scrolled: rgba(5, 14, 11, 0.88);
+      --bg-mobile-menu: rgba(6, 17, 14, 0.98);
+      --bg-chip: rgba(255, 255, 255, 0.045);
+      --bg-contact-box: rgba(5, 14, 11, 0.65);
+      --bg-popup: rgba(9, 24, 19, 0.86);
+      --emerald-main: #038061;
+      --emerald-bright: #10B981;
+      --emerald-saudi: #006C35;
+      --gold-main: #D8A562;
+      --gold-light: #F0CFA0;
+      --gold-soft: rgba(216, 165, 98, 0.14);
+      --text-primary: #F3F7F5;
+      --text-secondary: #A7BDB5;
+      --text-muted: #769187;
+      --hero-title-grad: linear-gradient(135deg, #FFFFFF 0%, #E6F2EE 55%, #F0CFA0 100%);
+      --border-subtle: rgba(216, 165, 98, 0.16);
+      --border-strong: rgba(216, 165, 98, 0.38);
+      --border-chip: rgba(255, 255, 255, 0.09);
+      --shadow-luxury: 0 20px 50px rgba(0, 0, 0, 0.45);
+      --lineart-stroke: rgba(216, 165, 98, 0.24);
+      --lineart-emerald: rgba(16, 185, 129, 0.34);
+      --lineart-grid: rgba(216, 165, 98, 0.06);
+      --contact-panel-bg: linear-gradient(135deg, rgba(0, 108, 53, 0.24) 0%, rgba(10, 25, 20, 0.92) 60%, rgba(216, 165, 98, 0.14) 100%);
+      --exp-tag-bg: rgba(0, 108, 53, 0.26);
+      --exp-tag-color: #A7F3D0;
+      --radius-lg: 20px;
+      --radius-md: 14px;
+      --radius-sm: 8px;
+      --transition: all 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    [data-theme="light"] {
+      --bg-deep: #F4F6F3;
+      --bg-surface: #FFFFFF;
+      --bg-card: rgba(255, 255, 255, 0.86);
+      --bg-card-hover: #FFFFFF;
+      --bg-nav-scrolled: rgba(244, 246, 243, 0.9);
+      --bg-mobile-menu: rgba(255, 255, 255, 0.98);
+      --bg-chip: rgba(0, 108, 53, 0.06);
+      --bg-contact-box: rgba(255, 255, 255, 0.9);
+      --bg-popup: rgba(255, 255, 255, 0.92);
+      --emerald-main: #038061;
+      --emerald-bright: #006C35;
+      --emerald-saudi: #006C35;
+      --gold-main: #A67936;
+      --gold-light: #8C6223;
+      --gold-soft: rgba(166, 121, 54, 0.12);
+      --text-primary: #0F231B;
+      --text-secondary: #3D564C;
+      --text-muted: #5F786E;
+      --hero-title-grad: linear-gradient(135deg, #062117 0%, #006C35 60%, #A67936 100%);
+      --border-subtle: rgba(0, 108, 53, 0.14);
+      --border-strong: rgba(166, 121, 54, 0.42);
+      --border-chip: rgba(0, 108, 53, 0.14);
+      --shadow-luxury: 0 18px 42px rgba(10, 35, 24, 0.10);
+      --lineart-stroke: rgba(166, 121, 54, 0.28);
+      --lineart-emerald: rgba(0, 108, 53, 0.28);
+      --lineart-grid: rgba(0, 108, 53, 0.055);
+      --contact-panel-bg: linear-gradient(135deg, rgba(0, 108, 53, 0.09) 0%, rgba(255, 255, 255, 0.95) 55%, rgba(216, 165, 98, 0.14) 100%);
+      --exp-tag-bg: rgba(0, 108, 53, 0.10);
+      --exp-tag-color: #006C35;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      font-size: 16px;
+    }
+
+    body {
+      font-family: 'Cairo', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+      background-color: var(--bg-deep);
+      color: var(--text-primary);
+      line-height: 1.7;
+      overflow-x: hidden;
+      position: relative;
+      transition: background-color 0.4s ease, color 0.4s ease;
+    }
+
+    html[lang="en"] body {
+      font-family: 'Plus Jakarta Sans', 'Cairo', system-ui, -apple-system, sans-serif;
+    }
+
+    /* Ambient Saudi Geometric Background */
+    .bg-pattern {
+      position: fixed;
+      inset: 0;
+      z-index: -3;
+      background-color: var(--bg-deep);
+      background-image:
+        radial-gradient(circle at 14% 16%, rgba(0, 108, 53, 0.15) 0%, transparent 44%),
+        radial-gradient(circle at 86% 22%, rgba(216, 165, 98, 0.10) 0%, transparent 40%),
+        radial-gradient(circle at 50% 88%, rgba(3, 128, 97, 0.10) 0%, transparent 50%);
+      transition: background-color 0.4s ease;
+    }
+
+    [data-theme="light"] .bg-pattern {
+      background-image:
+        radial-gradient(circle at 14% 16%, rgba(0, 108, 53, 0.07) 0%, transparent 44%),
+        radial-gradient(circle at 86% 22%, rgba(166, 121, 54, 0.08) 0%, transparent 40%),
+        radial-gradient(circle at 50% 88%, rgba(3, 128, 97, 0.06) 0%, transparent 50%);
+    }
+
+    .bg-blueprint-grid {
+      position: fixed;
+      inset: 0;
+      z-index: -2;
+      pointer-events: none;
+      background-image:
+        linear-gradient(to right, var(--lineart-grid) 1px, transparent 1px),
+        linear-gradient(to bottom, var(--lineart-grid) 1px, transparent 1px);
+      background-size: 64px 64px;
+    }
+
+    /* Scroll Progress Bar */
+    .scroll-progress {
+      position: fixed;
+      top: 0;
+      left: 0;
+      height: 3px;
+      width: 0%;
+      background: linear-gradient(90deg, var(--emerald-main), var(--gold-main), var(--gold-light));
+      z-index: 1000;
+      transition: width 0.1s linear;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1220px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* ==================== NAVBAR ==================== */
+    .navbar {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      z-index: 900;
+      padding: 16px 0;
+      transition: var(--transition);
+    }
+
+    .navbar.scrolled {
+      background: var(--bg-nav-scrolled);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      border-bottom: 1px solid var(--border-subtle);
+      padding: 12px 0;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.18);
+    }
+
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      text-decoration: none;
+      color: var(--text-primary);
+    }
+
+    .brand-text {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.25;
+      padding-inline-start: 12px;
+      border-inline-start: 3px solid var(--gold-main);
+    }
+
+    .brand-name {
+      font-size: 16px;
+      font-weight: 800;
+      color: var(--text-primary);
+    }
+
+    .brand-sub {
+      font-size: 11.5px;
+      color: var(--gold-main);
+      font-weight: 700;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      list-style: none;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      color: var(--text-secondary);
+      font-size: 14px;
+      font-weight: 600;
+      padding: 8px 14px;
+      border-radius: var(--radius-sm);
+      transition: var(--transition);
+    }
+
+    .nav-links a:hover,
+    .nav-links a.active {
+      color: var(--gold-light);
+      background: var(--gold-soft);
+    }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    /* Theme Toggle Icon Button */
+    .theme-btn {
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      background: var(--gold-soft);
+      border: 1px solid var(--border-strong);
+      color: var(--gold-light);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      transition: var(--transition);
+    }
+
+    .theme-btn:hover {
+      background: var(--gold-main);
+      color: #FFFFFF;
+      transform: rotate(15deg) scale(1.06);
+    }
+
+    .theme-btn svg {
+      width: 18px;
+      height: 18px;
+      stroke: currentColor;
+      fill: none;
+      stroke-width: 2;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+
+    .lang-btn {
+      background: var(--gold-soft);
+      border: 1px solid var(--border-strong);
+      color: var(--gold-light);
+      font-family: inherit;
+      font-size: 13px;
+      font-weight: 700;
+      padding: 7px 15px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: var(--transition);
+    }
+
+    .lang-btn:hover {
+      background: var(--gold-main);
+      color: #FFFFFF;
+    }
+
+    .mobile-toggle {
+      display: none;
+      background: transparent;
+      border: 1px solid var(--border-subtle);
+      color: var(--gold-light);
+      width: 38px;
+      height: 38px;
+      border-radius: 10px;
+      cursor: pointer;
+      align-items: center;
+      justify-content: center;
+      font-size: 18px;
+    }
+
+    /* ==================== HERO & ANIMATED URBAN PLANNING LINE ART ==================== */
+    .hero {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      padding: 120px 0 90px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    /* Animated Urban Masterplan / Architectural Line-Art Canvas */
+    .urban-lineart-bg {
+      position: absolute;
+      inset: 0;
+      z-index: 0;
+      pointer-events: none;
+      overflow: hidden;
+      opacity: 0.92;
+    }
+
+    .urban-lineart-svg {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      min-height: 620px;
+    }
+
+    .draw-line {
+      stroke-dasharray: 1600;
+      stroke-dashoffset: 1600;
+      animation: drawStroke 4.2s cubic-bezier(0.25, 0.8, 0.25, 1) forwards;
+    }
+
+    .draw-line-slow {
+      stroke-dasharray: 2200;
+      stroke-dashoffset: 2200;
+      animation: drawStroke 5.6s cubic-bezier(0.25, 0.8, 0.25, 1) 0.4s forwards;
+    }
+
+    .flow-transit {
+      stroke-dasharray: 10 14;
+      animation: dashFlow 18s linear infinite;
+    }
+
+    .flow-transit-rev {
+      stroke-dasharray: 6 12;
+      animation: dashFlowRev 22s linear infinite;
+    }
+
+    .gis-node {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: nodePulse 3.2s ease-in-out infinite;
+    }
+
+    .gis-node-delay {
+      animation-delay: 1.4s;
+    }
+
+    .compass-spin {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: slowRotate 45s linear infinite;
+    }
+
+    @keyframes drawStroke {
+      to { stroke-dashoffset: 0; }
+    }
+
+    @keyframes dashFlow {
+      from { stroke-dashoffset: 240; }
+      to { stroke-dashoffset: 0; }
+    }
+
+    @keyframes dashFlowRev {
+      from { stroke-dashoffset: 0; }
+      to { stroke-dashoffset: 240; }
+    }
+
+    @keyframes nodePulse {
+      0%, 100% { opacity: 0.45; transform: scale(1); }
+      50% { opacity: 1; transform: scale(1.65); }
+    }
+
+    @keyframes slowRotate {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+
+    .hero-grid {
+      position: relative;
+      z-index: 2;
+      display: grid;
+      grid-template-columns: 1.15fr 0.95fr;
+      gap: 52px;
+      align-items: center;
+    }
+
+    .hero-title {
+      font-size: clamp(2.2rem, 4.3vw, 3.45rem);
+      font-weight: 900;
+      line-height: 1.2;
+      margin-bottom: 14px;
+      background: var(--hero-title-grad);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .hero-role {
+      font-size: clamp(1.1rem, 2vw, 1.42rem);
+      font-weight: 700;
+      color: var(--gold-main);
+      margin-bottom: 20px;
+    }
+
+    .hero-desc {
+      font-size: 1.04rem;
+      color: var(--text-secondary);
+      margin-bottom: 30px;
+      max-width: 610px;
+    }
+
+    .hero-cta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin-bottom: 32px;
+    }
+
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 13px 28px;
+      border-radius: 12px;
+      background: linear-gradient(135deg, var(--emerald-saudi), var(--emerald-main));
+      color: #FFFFFF;
+      font-weight: 700;
+      font-size: 15px;
+      text-decoration: none;
+      border: 1px solid rgba(216, 165, 98, 0.45);
+      box-shadow: 0 10px 28px rgba(0, 108, 53, 0.34);
+      transition: var(--transition);
+      cursor: pointer;
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 14px 34px rgba(3, 128, 97, 0.48);
+      border-color: var(--gold-light);
+    }
+
+    .btn-outline {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 13px 26px;
+      border-radius: 12px;
+      background: var(--gold-soft);
+      color: var(--gold-light);
+      font-weight: 700;
+      font-size: 15px;
+      text-decoration: none;
+      border: 1px solid var(--border-strong);
+      transition: var(--transition);
+      cursor: pointer;
+    }
+
+    .btn-outline:hover {
+      background: var(--gold-main);
+      color: #FFFFFF;
+      transform: translateY(-3px);
+    }
+
+    .hero-badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .mini-badge {
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--text-secondary);
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: var(--bg-chip);
+      border: 1px solid var(--border-chip);
+    }
+
+    /* ==================== PORTRAIT + FLOATING SOFTWARE POPUPS ==================== */
+    .portrait-stage {
+      position: relative;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 28px 46px;
+    }
+
+    .portrait-ornament {
+      position: absolute;
+      width: min(370px, 85%);
+      aspect-ratio: 4 / 5;
+      border-radius: 28px;
+      border: 1px solid rgba(216, 165, 98, 0.28);
+      transform: rotate(3deg);
+      pointer-events: none;
+    }
+
+    .portrait-ornament-2 {
+      position: absolute;
+      width: min(370px, 85%);
+      aspect-ratio: 4 / 5;
+      border-radius: 26px;
+      border: 1px dashed rgba(3, 128, 97, 0.45);
+      transform: rotate(-2.5deg);
+      pointer-events: none;
+    }
+
+    .portrait-card {
+      position: relative;
+      width: 100%;
+      max-width: 350px;
+      aspect-ratio: 4 / 5;
+      border-radius: 24px;
+      overflow: hidden;
+      background: linear-gradient(160deg, #0E2920 0%, #06120E 100%);
+      border: 2px solid rgba(216, 165, 98, 0.55);
+      box-shadow: var(--shadow-luxury), 0 0 55px rgba(0, 108, 53, 0.22);
+      z-index: 2;
+    }
+
+    .portrait-card img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: top center;
+      display: block;
+      transition: transform 0.6s ease;
+    }
+
+    .portrait-card:hover img {
+      transform: scale(1.03);
+    }
+
+    .portrait-caption {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      padding: 26px 18px 16px;
+      background: linear-gradient(to top, rgba(5, 14, 11, 0.94) 15%, rgba(5, 14, 11, 0.52) 65%, transparent 100%);
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 10px;
+    }
+
+    .portrait-caption-title {
+      font-size: 14px;
+      font-weight: 800;
+      color: #F0CFA0;
+    }
+
+    .portrait-caption-sub {
+      font-size: 11.5px;
+      color: #CBDCD5;
+    }
+
+    .ksa-tag {
+      font-size: 11px;
+      font-weight: 800;
+      color: #FFFFFF;
+      background: var(--emerald-saudi);
+      border: 1px solid #D8A562;
+      padding: 4px 10px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+
+    /* Floating Software Icon Popups around Portrait */
+    .sw-popup {
+      position: absolute;
+      z-index: 5;
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      padding: 8px 13px;
+      border-radius: 14px;
+      background: var(--bg-popup);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border: 1px solid var(--border-strong);
+      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.28);
+      cursor: default;
+      transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+      animation: floatY 5.5s ease-in-out infinite;
+    }
+
+    .sw-popup:hover {
+      transform: scale(1.09) !important;
+      border-color: var(--emerald-bright);
+      box-shadow: 0 16px 34px rgba(0, 108, 53, 0.35);
+      z-index: 8;
+    }
+
+    .sw-icon {
+      width: 30px;
+      height: 30px;
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .sw-icon svg {
+      width: 18px;
+      height: 18px;
+    }
+
+    .sw-text {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.18;
+      text-align: start;
+    }
+
+    .sw-name {
+      font-size: 12.5px;
+      font-weight: 800;
+      color: var(--text-primary);
+      white-space: nowrap;
+    }
+
+    .sw-sub {
+      font-size: 10px;
+      font-weight: 600;
+      color: var(--gold-main);
+      white-space: nowrap;
+    }
+
+    /* Brand-tinted icon badges */
+    .ic-arcgis { background: rgba(0, 121, 193, 0.18); color: #38BDF8; border: 1px solid rgba(56, 189, 248, 0.35); }
+    .ic-autocad { background: rgba(229, 57, 53, 0.16); color: #F87171; border: 1px solid rgba(248, 113, 113, 0.35); }
+    .ic-powerbi { background: rgba(242, 200, 17, 0.16); color: #FBBF24; border: 1px solid rgba(251, 191, 36, 0.35); }
+    .ic-sketchup { background: rgba(14, 165, 233, 0.16); color: #60A5FA; border: 1px solid rgba(96, 165, 250, 0.35); }
+    .ic-lumion { background: rgba(16, 185, 129, 0.18); color: #34D399; border: 1px solid rgba(52, 211, 153, 0.35); }
+    .ic-msproj { background: rgba(33, 115, 70, 0.22); color: #4ADE80; border: 1px solid rgba(74, 222, 128, 0.35); }
+
+    [data-theme="light"] .ic-arcgis { color: #0284C7; }
+    [data-theme="light"] .ic-autocad { color: #DC2626; }
+    [data-theme="light"] .ic-powerbi { color: #B45309; }
+    [data-theme="light"] .ic-sketchup { color: #1D4ED8; }
+    [data-theme="light"] .ic-lumion { color: #047857; }
+    [data-theme="light"] .ic-msproj { color: #15803D; }
+
+    /* Popup Positions around Portrait */
+    .sw-1 { top: 4%; inset-inline-start: -8px; animation-delay: 0s; }
+    .sw-2 { top: 10%; inset-inline-end: -14px; animation-delay: 0.9s; }
+    .sw-3 { top: 44%; inset-inline-start: -24px; animation-delay: 1.7s; }
+    .sw-4 { top: 48%; inset-inline-end: -22px; animation-delay: 2.3s; }
+    .sw-5 { bottom: 10%; inset-inline-start: -10px; animation-delay: 1.2s; }
+    .sw-6 { bottom: 14%; inset-inline-end: -12px; animation-delay: 2.8s; }
+
+    @keyframes floatY {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-8px); }
+    }
+
+    /* ==================== ARCHITECTURAL SECTION DIVIDER ==================== */
+    .arch-divider {
+      width: 100%;
+      max-width: 1220px;
+      margin: 0 auto;
+      padding: 0 24px;
+      opacity: 0.7;
+    }
+
+    .arch-divider svg {
+      width: 100%;
+      height: 28px;
+      display: block;
+    }
+
+    /* ==================== STATS STRIP ==================== */
+    .stats-strip {
+      margin-top: -16px;
+      margin-bottom: 50px;
+      position: relative;
+      z-index: 3;
+    }
+
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 18px;
+    }
+
+    .stat-card {
+      background: var(--bg-card);
+      backdrop-filter: blur(14px);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-md);
+      padding: 24px 20px;
+      text-align: center;
+      box-shadow: var(--shadow-luxury);
+      transition: var(--transition);
+    }
+
+    .stat-card:hover {
+      border-color: var(--gold-main);
+      transform: translateY(-4px);
+      background: var(--bg-card-hover);
+    }
+
+    .stat-num {
+      font-size: 2.1rem;
+      font-weight: 900;
+      color: var(--gold-light);
+      line-height: 1.15;
+      margin-bottom: 6px;
+    }
+
+    .stat-label {
+      font-size: 13.5px;
+      font-weight: 600;
+      color: var(--text-secondary);
+    }
+
+    /* ==================== SECTIONS ==================== */
+    section.content-section {
+      padding: 72px 0;
+      position: relative;
+    }
+
+    .section-head {
+      margin-bottom: 40px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .section-eyebrow {
+      font-size: 13px;
+      font-weight: 800;
+      color: var(--gold-main);
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .section-eyebrow::before {
+      content: "";
+      width: 28px;
+      height: 2px;
+      background: var(--gold-main);
+      display: inline-block;
+    }
+
+    .section-title {
+      font-size: clamp(1.65rem, 3vw, 2.3rem);
+      font-weight: 900;
+      color: var(--text-primary);
+    }
+
+    .section-subtitle {
+      font-size: 15px;
+      color: var(--text-secondary);
+      max-width: 680px;
+    }
+
+    /* Filter Pills */
+    .filter-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 30px;
+    }
+
+    .filter-btn {
+      font-family: inherit;
+      font-size: 13.5px;
+      font-weight: 700;
+      padding: 9px 18px;
+      border-radius: 999px;
+      background: var(--bg-chip);
+      border: 1px solid var(--border-subtle);
+      color: var(--text-secondary);
+      cursor: pointer;
+      transition: var(--transition);
+    }
+
+    .filter-btn:hover,
+    .filter-btn.active {
+      background: linear-gradient(135deg, var(--emerald-saudi), var(--emerald-main));
+      border-color: var(--gold-main);
+      color: #FFFFFF;
+    }
+
+    /* Experience Timeline */
+    .timeline {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      gap: 22px;
+    }
+
+    .exp-card {
+      background: var(--bg-card);
+      backdrop-filter: blur(14px);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-lg);
+      padding: 28px 30px;
+      position: relative;
+      transition: var(--transition);
+      overflow: hidden;
+      box-shadow: var(--shadow-luxury);
+    }
+
+    .exp-card::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      inset-inline-start: 0;
+      width: 4px;
+      background: linear-gradient(to bottom, var(--gold-main), var(--emerald-main));
+    }
+
+    .exp-card:hover {
+      border-color: var(--border-strong);
+      background: var(--bg-card-hover);
+      transform: translateY(-3px);
+    }
+
+    .exp-card.hidden-item {
+      display: none;
+    }
+
+    .exp-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 10px;
+    }
+
+    .exp-role {
+      font-size: 1.18rem;
+      font-weight: 800;
+      color: var(--text-primary);
+    }
+
+    .exp-org {
+      font-size: 0.98rem;
+      font-weight: 700;
+      color: var(--gold-light);
+      margin-top: 2px;
+    }
+
+    .exp-tag {
+      font-size: 12.5px;
+      font-weight: 700;
+      padding: 5px 14px;
+      border-radius: 999px;
+      background: var(--exp-tag-bg);
+      border: 1px solid rgba(16, 185, 129, 0.32);
+      color: var(--exp-tag-color);
+      white-space: nowrap;
+    }
+
+    .exp-list {
+      margin-top: 14px;
+      padding-inline-start: 20px;
+      display: grid;
+      gap: 7px;
+    }
+
+    .exp-list li {
+      font-size: 0.96rem;
+      color: var(--text-secondary);
+    }
+
+    .exp-roles-strip {
+      margin-top: 14px;
+      padding-top: 12px;
+      border-top: 1px solid var(--border-subtle);
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .role-chip {
+      font-size: 12px;
+      font-weight: 700;
+      padding: 4px 11px;
+      border-radius: 6px;
+      background: var(--gold-soft);
+      color: var(--gold-light);
+      border: 1px solid rgba(216, 165, 98, 0.25);
+    }
+
+    /* Projects Grid */
+    .projects-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px;
+    }
+
+    .project-card {
+      background: var(--bg-card);
+      backdrop-filter: blur(14px);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-lg);
+      padding: 26px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 16px;
+      box-shadow: var(--shadow-luxury);
+      transition: var(--transition);
+    }
+
+    .project-card:hover {
+      transform: translateY(-6px);
+      border-color: var(--gold-main);
+    }
+
+    .project-cat {
+      font-size: 12px;
+      font-weight: 800;
+      color: var(--emerald-bright);
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      margin-bottom: 8px;
+    }
+
+    .project-title {
+      font-size: 1.08rem;
+      font-weight: 800;
+      color: var(--text-primary);
+      margin-bottom: 10px;
+      line-height: 1.45;
+    }
+
+    .project-desc {
+      font-size: 0.92rem;
+      color: var(--text-secondary);
+    }
+
+    .project-footer {
+      padding-top: 14px;
+      border-top: 1px solid var(--border-subtle);
+      font-size: 12.5px;
+      font-weight: 700;
+      color: var(--gold-main);
+    }
+
+    /* Skills Matrix */
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 22px;
+    }
+
+    .skill-box {
+      background: var(--bg-card);
+      backdrop-filter: blur(14px);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-lg);
+      padding: 26px 28px;
+      box-shadow: var(--shadow-luxury);
+      transition: var(--transition);
+    }
+
+    .skill-box:hover {
+      border-color: var(--border-strong);
+    }
+
+    .skill-box-title {
+      font-size: 1.08rem;
+      font-weight: 800;
+      color: var(--gold-light);
+      margin-bottom: 16px;
+    }
+
+    .skill-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .skill-tag {
+      padding: 8px 15px;
+      border-radius: 10px;
+      background: var(--bg-chip);
+      border: 1px solid var(--border-chip);
+      color: var(--text-primary);
+      font-size: 13.5px;
+      font-weight: 600;
+      transition: var(--transition);
+    }
+
+    .skill-tag:hover {
+      background: var(--emerald-saudi);
+      border-color: var(--gold-main);
+      color: #FFFFFF;
+      transform: translateY(-2px);
+    }
+
+    /* Education & Certs Grid */
+    .edu-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 24px;
+    }
+
+    .edu-card {
+      background: var(--bg-card);
+      backdrop-filter: blur(14px);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-lg);
+      padding: 28px;
+      box-shadow: var(--shadow-luxury);
+    }
+
+    .edu-card-title {
+      font-size: 1.15rem;
+      font-weight: 800;
+      color: var(--gold-light);
+      margin-bottom: 18px;
+      padding-bottom: 10px;
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    .edu-item {
+      padding: 12px 0;
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    .edu-item:last-child {
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+
+    .edu-item-name {
+      font-size: 1rem;
+      font-weight: 800;
+      color: var(--text-primary);
+    }
+
+    .edu-item-org {
+      font-size: 0.9rem;
+      color: var(--text-secondary);
+      margin-top: 3px;
+    }
+
+    /* ==================== CONTACT SECTION (4 SEPARATE CARDS) ==================== */
+    .contact-panel {
+      background: var(--contact-panel-bg);
+      border: 1px solid var(--border-strong);
+      border-radius: 26px;
+      padding: 48px 36px;
+      text-align: center;
+      box-shadow: var(--shadow-luxury);
+    }
+
+    .contact-title {
+      font-size: clamp(1.6rem, 3vw, 2.2rem);
+      font-weight: 900;
+      margin-bottom: 12px;
+      color: var(--text-primary);
+    }
+
+    .contact-desc {
+      color: var(--text-secondary);
+      max-width: 620px;
+      margin: 0 auto 32px;
+      font-size: 1rem;
+    }
+
+    .contact-cards {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 16px;
+      max-width: 1060px;
+      margin: 0 auto 30px;
+    }
+
+    .contact-box {
+      background: var(--bg-contact-box);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-md);
+      padding: 22px 16px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      transition: var(--transition);
+    }
+
+    .contact-box:hover {
+      border-color: var(--gold-main);
+      transform: translateY(-4px);
+    }
+
+    .contact-box-label {
+      font-size: 12.5px;
+      font-weight: 800;
+      color: var(--gold-main);
+    }
+
+    .contact-box-val {
+      font-size: 14.5px;
+      font-weight: 700;
+      color: var(--text-primary);
+      word-break: break-word;
+    }
+
+    .ltr-val {
+      direction: ltr;
+    }
+
+    .copy-mini {
+      margin-top: 4px;
+      background: var(--gold-soft);
+      border: 1px solid var(--border-strong);
+      color: var(--gold-light);
+      font-family: inherit;
+      font-size: 11.5px;
+      font-weight: 700;
+      padding: 4px 12px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: var(--transition);
+    }
+
+    .copy-mini:hover {
+      background: var(--gold-main);
+      color: #FFFFFF;
+    }
+
+    /* Footer */
+    footer {
+      border-top: 1px solid var(--border-subtle);
+      padding: 28px 0;
+      text-align: center;
+      color: var(--text-muted);
+      font-size: 13.5px;
+    }
+
+    /* Toast Notification */
+    .toast {
+      position: fixed;
+      bottom: 28px;
+      left: 50%;
+      transform: translateX(-50%) translateY(80px);
+      background: var(--emerald-saudi);
+      color: #FFFFFF;
+      border: 1px solid var(--gold-main);
+      padding: 12px 24px;
+      border-radius: 999px;
+      font-size: 14px;
+      font-weight: 700;
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35);
+      opacity: 0;
+      pointer-events: none;
+      transition: all 0.35s ease;
+      z-index: 1200;
+    }
+
+    .toast.show {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
+
+    /* Back to Top */
+    .back-top {
+      position: fixed;
+      bottom: 26px;
+      inset-inline-end: 26px;
+      width: 46px;
+      height: 46px;
+      border-radius: 12px;
+      background: var(--bg-surface);
+      border: 1px solid var(--gold-main);
+      color: var(--gold-light);
+      font-size: 18px;
+      font-weight: 800;
+      cursor: pointer;
+      opacity: 0;
+      pointer-events: none;
+      transition: var(--transition);
+      z-index: 800;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: var(--shadow-luxury);
+    }
+
+    .back-top.visible {
+      opacity: 1;
+      pointer-events: auto;
+    }
+
+    .back-top:hover {
+      background: var(--gold-main);
+      color: #FFFFFF;
+      transform: translateY(-4px);
+    }
+
+    /* Reveal Animations */
+    .reveal {
+      opacity: 0;
+      transform: translateY(24px);
+      transition: opacity 0.7s cubic-bezier(0.22, 1, 0.36, 1), transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* ==================== RESPONSIVE ==================== */
+    @media (max-width: 1080px) {
+      .hero-grid {
+        grid-template-columns: 1fr;
+        text-align: center;
+        gap: 44px;
+      }
+      .hero-desc {
+        margin-inline: auto;
+      }
+      .hero-cta, .hero-badges {
+        justify-content: center;
+      }
+      .portrait-stage {
+        order: -1;
+        max-width: 480px;
+        margin: 0 auto;
+        width: 100%;
+      }
+      .stats-grid,
+      .contact-cards {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .projects-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 768px) {
+      .nav-links {
+        position: fixed;
+        top: 72px;
+        left: 16px;
+        right: 16px;
+        background: var(--bg-mobile-menu);
+        backdrop-filter: blur(20px);
+        border: 1px solid var(--border-strong);
+        border-radius: 16px;
+        flex-direction: column;
+        padding: 16px;
+        display: none;
+        box-shadow: var(--shadow-luxury);
+      }
+      .nav-links.open {
+        display: flex;
+      }
+      .nav-links a {
+        width: 100%;
+        text-align: center;
+        padding: 12px;
+      }
+      .mobile-toggle {
+        display: flex;
+      }
+      .portrait-stage {
+        padding: 16px 8px 80px;
+      }
+      .portrait-card {
+        max-width: 280px;
+      }
+      .sw-popup {
+        padding: 6px 9px;
+        gap: 6px;
+      }
+      .sw-icon {
+        width: 24px;
+        height: 24px;
+      }
+      .sw-icon svg {
+        width: 14px;
+        height: 14px;
+      }
+      .sw-name {
+        font-size: 11px;
+      }
+      .sw-sub {
+        display: none;
+      }
+      .sw-1 { top: 2%; inset-inline-start: 0; }
+      .sw-2 { top: 6%; inset-inline-end: 0; }
+      .sw-3 { top: 44%; inset-inline-start: -4px; }
+      .sw-4 { top: 46%; inset-inline-end: -4px; }
+      .sw-5 { bottom: 18px; inset-inline-start: 6%; }
+      .sw-6 { bottom: 18px; inset-inline-end: 6%; }
+
+      .projects-grid,
+      .skills-grid,
+      .edu-grid,
+      .contact-cards {
+        grid-template-columns: 1fr;
+      }
+      .contact-panel {
+        padding: 32px 20px;
+      }
+      .exp-card {
+        padding: 22px 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="scroll-progress" id="scrollProgress"></div>
+  <div class="bg-pattern"></div>
+  <div class="bg-blueprint-grid"></div>
+
+  <!-- Navbar -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#home" class="brand">
+        <div class="brand-text">
+          <span class="brand-name" data-i18n="brandName">م. محمد سعد الأكلبي</span>
+          <span class="brand-sub" data-i18n="brandSub">التخطيط العمراني وإدارة المشاريع</span>
+        </div>
+      </a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="active" data-i18n="navHome">الرئيسية</a></li>
+        <li><a href="#experience" data-i18n="navExp">الخبرات المهنية</a></li>
+        <li><a href="#projects" data-i18n="navProj">أبرز المشاريع</a></li>
+        <li><a href="#skills" data-i18n="navSkills">المهارات</a></li>
+        <li><a href="#education" data-i18n="navEdu">التعليم والشهادات</a></li>
+        <li><a href="#contact" data-i18n="navContact">التواصل</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <!-- Day / Night Mode Toggle Button -->
+        <button type="button" class="theme-btn" id="themeToggle" title="الوضع النهاري / الليلي" aria-label="Toggle Light/Dark Mode">
+          <svg id="themeIconSun" viewBox="0 0 24 24">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg id="themeIconMoon" viewBox="0 0 24 24" style="display:none;">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <button type="button" class="lang-btn" id="langToggle">English</button>
+        <button type="button" class="mobile-toggle" id="mobileToggle" aria-label="Menu">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+    <!-- Animated Urban Planning & Masterplan Architectural Line-Art -->
+    <div class="urban-lineart-bg" aria-hidden="true">
+      <svg class="urban-lineart-svg" viewBox="0 0 1440 760" preserveAspectRatio="xMidYMax slice" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <!-- Topographic / Urban Contour Curves -->
+        <path class="draw-line-slow" d="M-40 610 C 180 540, 310 680, 560 590 C 810 500, 990 650, 1230 560 C 1350 515, 1420 535, 1500 500" stroke="var(--lineart-stroke)" stroke-width="1.2"/>
+        <path class="draw-line-slow" d="M-40 655 C 210 585, 360 725, 610 635 C 860 545, 1020 690, 1270 605 C 1370 570, 1430 585, 1500 555" stroke="var(--lineart-emerald)" stroke-width="1"/>
+
+        <!-- Animated Transit / Corridor Flow Lines -->
+        <path class="flow-transit" d="M-20 520 L 220 520 L 340 440 L 660 440 L 790 520 L 1160 520 L 1280 430 L 1480 430" stroke="var(--lineart-emerald)" stroke-width="1.6"/>
+        <path class="flow-transit-rev" d="M1480 695 L 1120 695 L 980 610 L 520 610 L 390 695 L -20 695" stroke="var(--lineart-stroke)" stroke-width="1.3"/>
+
+        <!-- Architectural Urban Skyline & Zoning Masterplan Wireframe -->
+        <g stroke="var(--lineart-stroke)" stroke-width="1.25">
+          <path class="draw-line" d="M40 760 V 600 H 110 V 760 M 110 640 H 170 V 760 M 170 560 H 245 V 760 M 208 560 V 520" />
+          <path class="draw-line" d="M275 760 V 625 L 325 585 L 375 625 V 760 M 325 585 V 760" />
+          <path class="draw-line" d="M420 760 V 650 H 520 V 760 M 445 650 V 610 H 495 V 650" />
+          <!-- Iconic Saudi / Modern Tower Silhouette Wireframe -->
+          <path class="draw-line" d="M1110 760 V 485 L 1150 420 L 1190 485 V 760 M 1150 420 V 385 M 1130 520 H 1170 M 1125 570 H 1175 M 1120 620 H 1180" />
+          <path class="draw-line" d="M1220 760 V 550 H 1295 V 760 M 1295 605 H 1375 V 760" />
+        </g>
+
+        <!-- Drafting Compass Rose & Zoning Radar (Top Corner) -->
+        <g class="compass-spin" transform="translate(1310, 165)" stroke="var(--lineart-stroke)" stroke-width="1">
+          <circle cx="0" cy="0" r="58" stroke-dasharray="4 6"/>
+          <circle cx="0" cy="0" r="36"/>
+          <line x1="0" y1="-68" x2="0" y2="68"/>
+          <line x1="-68" y1="0" x2="68" y2="0"/>
+          <polygon points="0,-48 6,-12 0,-20 -6,-12" fill="var(--lineart-emerald)" stroke="none"/>
+        </g>
+
+        <!-- Pulsing GIS Waypoint Nodes -->
+        <g fill="var(--lineart-emerald)">
+          <circle class="gis-node" cx="220" cy="520" r="4"/>
+          <circle class="gis-node gis-node-delay" cx="340" cy="440" r="4.5"/>
+          <circle class="gis-node" cx="660" cy="440" r="4"/>
+          <circle class="gis-node gis-node-delay" cx="790" cy="520" r="4.5"/>
+          <circle class="gis-node" cx="1160" cy="520" r="4"/>
+          <circle class="gis-node gis-node-delay" cx="1280" cy="430" r="4.5"/>
+        </g>
+      </svg>
+    </div>
+
+    <div class="container hero-grid">
+      <div class="hero-content reveal">
+        <h1 class="hero-title" data-i18n="heroName">المهندس محمد سعد الأكلبي</h1>
+        <div class="hero-role" data-i18n="heroRole">مهندس تخطيط عمراني وإقليمي | قيادة المشاريع ونظم المعلومات الجغرافية (GIS)</div>
+
+        <p class="hero-desc" data-i18n="heroDesc">
+          مهندس تخطيط عمراني وإقليمي متخصص في تصميم وتطوير المشاريع الكبرى بما يواكب رؤية المملكة 2030، بخبرة عملية راسخة في التخطيط الحضري، وتحليل البيانات المكانية (GIS)، وتخطيط النقل وإدارة الحشود في المشاعر المقدسة، وتطوير الأعمال وقيادة فرق العمل الهندسية.
+        </p>
+
+        <div class="hero-cta">
+          <a href="#contact" class="btn-primary" data-i18n="ctaContact">تواصل مباشر</a>
+          <a href="#projects" class="btn-outline" data-i18n="ctaProjects">استعراض المشاريع</a>
+        </div>
+
+        <div class="hero-badges">
+          <span class="mini-badge" data-i18n="badge1">شهادة إدارة المشاريع الاحترافية (PMP)</span>
+          <span class="mini-badge" data-i18n="badge2">مشاريع المشاعر المقدسة</span>
+          <span class="mini-badge" data-i18n="badge3">تحليل GIS وتخطيط النقل</span>
+        </div>
+      </div>
+
+      <!-- Portrait with Floating Software Popups -->
+      <div class="portrait-stage reveal">
+        <div class="portrait-ornament"></div>
+        <div class="portrait-ornament-2"></div>
+
+        <!-- Popup 1: ArcGIS Pro -->
+        <div class="sw-popup sw-1" title="ArcGIS Pro — Spatial Analysis & GIS">
+          <div class="sw-icon ic-arcgis">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="12" cy="12" r="9"/>
+              <path d="M3 12h18M12 3a13 13 0 0 1 0 18M12 3a13 13 0 0 0 0 18"/>
+            </svg>
+          </div>
+          <div class="sw-text">
+            <span class="sw-name">ArcGIS Pro</span>
+            <span class="sw-sub">GIS &amp; Spatial</span>
+          </div>
+        </div>
+
+        <!-- Popup 2: AutoCAD -->
+        <div class="sw-popup sw-2" title="AutoCAD — Urban & Engineering Drafting">
+          <div class="sw-icon ic-autocad">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <polygon points="12 3 21 19 3 19 12 3"/>
+              <line x1="12" y1="9" x2="12" y2="19"/>
+              <line x1="7.5" y1="15" x2="16.5" y2="15"/>
+            </svg>
+          </div>
+          <div class="sw-text">
+            <span class="sw-name">AutoCAD</span>
+            <span class="sw-sub">CAD Drafting</span>
+          </div>
+        </div>
+
+        <!-- Popup 3: Power BI -->
+        <div class="sw-popup sw-3" title="Power BI — Data Analytics & Dashboards">
+          <div class="sw-icon ic-powerbi">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <rect x="4" y="13" width="3.5" height="7" rx="1"/>
+              <rect x="10.25" y="9" width="3.5" height="11" rx="1"/>
+              <rect x="16.5" y="4" width="3.5" height="16" rx="1"/>
+            </svg>
+          </div>
+          <div class="sw-text">
+            <span class="sw-name">Power BI</span>
+            <span class="sw-sub">Analytics</span>
+          </div>
+        </div>
+
+        <!-- Popup 4: SketchUp -->
+        <div class="sw-popup sw-4" title="SketchUp — 3D Urban Modeling">
+          <div class="sw-icon ic-sketchup">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M12 2L3 7v10l9 5 9-5V7l-9-5z"/>
+              <path d="M3 7l9 5 9-5M12 22V12"/>
+            </svg>
+          </div>
+          <div class="sw-text">
+            <span class="sw-name">SketchUp</span>
+            <span class="sw-sub">3D Modeling</span>
+          </div>
+        </div>
+
+        <!-- Popup 5: Lumion -->
+        <div class="sw-popup sw-5" title="Lumion — 3D Architectural Visualization">
+          <div class="sw-icon ic-lumion">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M12 3l8 14H4L12 3z"/>
+              <circle cx="12" cy="13" r="2.2"/>
+            </svg>
+          </div>
+          <div class="sw-text">
+            <span class="sw-name">Lumion</span>
+            <span class="sw-sub">3D Rendering</span>
+          </div>
+        </div>
+
+        <!-- Popup 6: MS Project -->
+        <div class="sw-popup sw-6" title="MS Project — Project Scheduling & Management">
+          <div class="sw-icon ic-msproj">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <rect x="3" y="4" width="18" height="16" rx="2"/>
+              <line x1="7" y1="9" x2="13" y2="9"/>
+              <line x1="10" y1="13" x2="17" y2="13"/>
+              <line x1="7" y1="17" x2="14" y2="17"/>
+            </svg>
+          </div>
+          <div class="sw-text">
+            <span class="sw-name">MS Project</span>
+            <span class="sw-sub">Planning</span>
+          </div>
+        </div>
+
+        <!-- Main Portrait Card -->
+        <div class="portrait-card">
+          <img
+            src="https://i.ibb.co/V0rVrGqp/Whats-App-Image-2026-12-07-at-12-45-27-PM.jpg"
+            alt="Eng. Mohamed Saad Alaklabi"
+            loading="eager"
+          />
+          <div class="portrait-caption">
+            <div>
+              <div class="portrait-caption-title" data-i18n="portraitName">م. محمد سعد الأكلبي</div>
+              <div class="portrait-caption-sub" data-i18n="portraitRole">التخطيط العمراني والإقليمي</div>
+            </div>
+            <span class="ksa-tag" data-i18n="ksaTag">المملكة العربية السعودية</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Key Metrics Strip -->
+  <div class="stats-strip">
+    <div class="container">
+      <div class="stats-grid">
+        <div class="stat-card reveal">
+          <div class="stat-num" data-count="6" data-suffix="+">0</div>
+          <div class="stat-label" data-i18n="stat1">مواسم حج في النقل وإدارة الحشود</div>
+        </div>
+        <div class="stat-card reveal">
+          <div class="stat-num" data-count="10" data-suffix="+">0</div>
+          <div class="stat-label" data-i18n="stat2">مشاريع استراتيجية وهندسية كبرى</div>
+        </div>
+        <div class="stat-card reveal">
+          <div class="stat-num" data-count="6" data-suffix="">0</div>
+          <div class="stat-label" data-i18n="stat3">مناصب قيادية وتخطيطية متقدمة</div>
+        </div>
+        <div class="stat-card reveal">
+          <div class="stat-num">PMP</div>
+          <div class="stat-label" data-i18n="stat4">اعتماد احترافي في إدارة المشاريع</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Architectural Line Divider -->
+  <div class="arch-divider" aria-hidden="true">
+    <svg viewBox="0 0 1200 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <line x1="0" y1="14" x2="540" y2="14" stroke="var(--lineart-stroke)" stroke-width="1"/>
+      <polygon points="600,3 611,14 600,25 589,14" stroke="var(--gold-main)" stroke-width="1.2" fill="none"/>
+      <circle cx="600" cy="14" r="2.5" fill="var(--emerald-bright)"/>
+      <line x1="556" y1="14" x2="582" y2="14" stroke="var(--lineart-emerald)" stroke-width="1.5"/>
+      <line x1="618" y1="14" x2="644" y2="14" stroke="var(--lineart-emerald)" stroke-width="1.5"/>
+      <line x1="660" y1="14" x2="1200" y2="14" stroke="var(--lineart-stroke)" stroke-width="1"/>
+    </svg>
+  </div>
+
+  <!-- Experience Section -->
+  <section class="content-section" id="experience">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="section-eyebrow" data-i18n="expEyebrow">المسيرة المهنية</span>
+        <h2 class="section-title" data-i18n="expTitle">الخبرات العملية والقيادية</h2>
+        <p class="section-subtitle" data-i18n="expSub">
+          مسيرة مهنية متكاملة تجمع بين القيادة الميدانية، التخطيط العمراني للمشاعر المقدسة، وتطوير الأعمال الهندسية.
+        </p>
+      </div>
+
+      <div class="filter-bar reveal">
+        <button type="button" class="filter-btn active" data-filter="all" data-i18n="fltAll">جميع الخبرات</button>
+        <button type="button" class="filter-btn" data-filter="holysites" data-i18n="fltHoly">المشاعر المقدسة والحج</button>
+        <button type="button" class="filter-btn" data-filter="leadership" data-i18n="fltLead">القيادة وتطوير الأعمال</button>
+        <button type="button" class="filter-btn" data-filter="urban" data-i18n="fltUrban">التخطيط الحضري والبلدي</button>
+      </div>
+
+      <div class="timeline" id="experienceList"></div>
+    </div>
+  </section>
+
+  <!-- Flagship Projects Section -->
+  <section class="content-section" id="projects">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="section-eyebrow" data-i18n="projEyebrow">محفظة الإنجازات</span>
+        <h2 class="section-title" data-i18n="projTitle">أبرز المشاريع الاستراتيجية</h2>
+        <p class="section-subtitle" data-i18n="projSub">
+          نماذج من المشاريع الوطنية والتنموية التي شارك في تخطيطها وإدارتها في مكة المكرمة والمشاعر المقدسة وجدة والطائف.
+        </p>
+      </div>
+
+      <div class="projects-grid" id="projectsGrid"></div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section class="content-section" id="skills">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="section-eyebrow" data-i18n="skillsEyebrow">القدرات والكفاءات</span>
+        <h2 class="section-title" data-i18n="skillsTitle">المهارات التقنية والقيادية</h2>
+      </div>
+
+      <div class="skills-grid" id="skillsGrid"></div>
+    </div>
+  </section>
+
+  <!-- Education, Certifications & COOP -->
+  <section class="content-section" id="education">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="section-eyebrow" data-i18n="eduEyebrow">التأهيل الأكاديمي والمهني</span>
+        <h2 class="section-title" data-i18n="eduTitle">التعليم، الشهادات، والتدريب التعاوني</h2>
+      </div>
+
+      <div class="edu-grid" id="eduGrid"></div>
+    </div>
+  </section>
+
+  <!-- Contact Section (Location & Languages Separated into Independent Cards) -->
+  <section class="content-section" id="contact">
+    <div class="container">
+      <div class="contact-panel reveal">
+        <h2 class="contact-title" data-i18n="contactTitle">للتواصل والتعاون المهني</h2>
+        <p class="contact-desc" data-i18n="contactDesc">
+          متاح للفرص القيادية، الاستشارات الهندسية، ومشاريع التخطيط العمراني وتطوير الأعمال في المملكة العربية السعودية.
+        </p>
+
+        <div class="contact-cards">
+          <!-- Card 1: Phone -->
+          <div class="contact-box">
+            <span class="contact-box-label" data-i18n="lblPhone">رقم الجوال</span>
+            <span class="contact-box-val ltr-val">+966 59 498 9917</span>
+            <button type="button" class="copy-mini" onclick="copyText('0594989917')" data-i18n="btnCopy">نسخ الرقم</button>
+          </div>
+
+          <!-- Card 2: Email -->
+          <div class="contact-box">
+            <span class="contact-box-label" data-i18n="lblEmail">البريد الإلكتروني</span>
+            <span class="contact-box-val ltr-val">mohalaklobi@gmail.com</span>
+            <button type="button" class="copy-mini" onclick="copyText('mohalaklobi@gmail.com')" data-i18n="btnCopyEmail">نسخ البريد</button>
+          </div>
+
+          <!-- Card 3: Location (Separate Card) -->
+          <div class="contact-box">
+            <span class="contact-box-label" data-i18n="lblLocation">الموقع</span>
+            <span class="contact-box-val" data-i18n="valLocation">المملكة العربية السعودية</span>
+          </div>
+
+          <!-- Card 4: Languages (Separate Card) -->
+          <div class="contact-box">
+            <span class="contact-box-label" data-i18n="lblLanguages">اللغات</span>
+            <span class="contact-box-val" data-i18n="valLanguages">العربية &nbsp;|&nbsp; الإنجليزية</span>
+          </div>
+        </div>
+
+        <div class="hero-cta" style="justify-content: center; margin-bottom: 0;">
+          <a href="https://wa.me/966594989917" target="_blank" rel="noopener" class="btn-primary" data-i18n="btnWhatsapp">تواصل عبر واتساب</a>
+          <a href="mailto:mohalaklobi@gmail.com" class="btn-outline" data-i18n="btnSendMail">إرسال بريد إلكتروني</a>
+          <a href="tel:+966594989917" class="btn-outline" data-i18n="btnCall">اتصال مباشر</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <span data-i18n="footerCopy">© 2026 المهندس محمد سعد الأكلبي — جميع الحقوق محفوظة</span>
+    </div>
+  </footer>
+
+  <button type="button" class="back-top" id="backTop" aria-label="Back to top">↑</button>
+  <div class="toast" id="toast"></div>
+
+  <script>
+    const DATA = {
+      ar: {
+        brandName: "م. محمد سعد الأكلبي",
+        brandSub: "التخطيط العمراني وإدارة المشاريع",
+        navHome: "الرئيسية",
+        navExp: "الخبرات المهنية",
+        navProj: "أبرز المشاريع",
+        navSkills: "المهارات",
+        navEdu: "التعليم والشهادات",
+        navContact: "التواصل",
+        heroName: "المهندس محمد سعد الأكلبي",
+        heroRole: "مهندس تخطيط عمراني وإقليمي | قيادة المشاريع ونظم المعلومات الجغرافية (GIS)",
+        heroDesc: "مهندس تخطيط عمراني وإقليمي متخصص في تصميم وتطوير المشاريع الكبرى بما يواكب رؤية المملكة 2030، بخبرة عملية راسخة في التخطيط الحضري، وتحليل البيانات المكانية (GIS)، وتخطيط النقل وإدارة الحشود في المشاعر المقدسة، وتطوير الأعمال وقيادة فرق العمل الهندسية.",
+        ctaContact: "تواصل مباشر",
+        ctaProjects: "استعراض المشاريع",
+        badge1: "شهادة إدارة المشاريع الاحترافية (PMP)",
+        badge2: "مشاريع المشاعر المقدسة",
+        badge3: "تحليل GIS وتخطيط النقل",
+        portraitName: "م. محمد سعد الأكلبي",
+        portraitRole: "التخطيط العمراني والإقليمي",
+        ksaTag: "المملكة العربية السعودية",
+        stat1: "مواسم حج في النقل وإدارة الحشود",
+        stat2: "مشاريع استراتيجية وهندسية كبرى",
+        stat3: "مناصب قيادية وتخطيطية متقدمة",
+        stat4: "اعتماد احترافي في إدارة المشاريع",
+        expEyebrow: "المسيرة المهنية",
+        expTitle: "الخبرات العملية والقيادية",
+        expSub: "مسيرة مهنية متكاملة تجمع بين القيادة الميدانية، التخطيط العمراني للمشاعر المقدسة، وتطوير الأعمال الهندسية.",
+        fltAll: "جميع الخبرات",
+        fltHoly: "المشاعر المقدسة والحج",
+        fltLead: "القيادة وتطوير الأعمال",
+        fltUrban: "التخطيط الحضري والبلدي",
+        projEyebrow: "محفظة الإنجازات",
+        projTitle: "أبرز المشاريع الاستراتيجية",
+        projSub: "نماذج من المشاريع الوطنية والتنموية التي شارك في تخطيطها وإدارتها في مكة المكرمة والمشاعر المقدسة وجدة والطائف.",
+        skillsEyebrow: "القدرات والكفاءات",
+        skillsTitle: "المهارات التقنية والقيادية",
+        eduEyebrow: "التأهيل الأكاديمي والمهني",
+        eduTitle: "التعليم، الشهادات، والتدريب التعاوني",
+        contactTitle: "للتواصل والتعاون المهني",
+        contactDesc: "متاح للفرص القيادية، الاستشارات الهندسية، ومشاريع التخطيط العمراني وتطوير الأعمال في المملكة العربية السعودية.",
+        lblPhone: "رقم الجوال",
+        lblEmail: "البريد الإلكتروني",
+        lblLocation: "الموقع",
+        valLocation: "المملكة العربية السعودية",
+        lblLanguages: "اللغات",
+        valLanguages: "العربية | الإنجليزية",
+        btnCopy: "نسخ الرقم",
+        btnCopyEmail: "نسخ البريد",
+        btnWhatsapp: "تواصل عبر واتساب",
+        btnSendMail: "إرسال بريد إلكتروني",
+        btnCall: "اتصال مباشر",
+        footerCopy: "© 2026 المهندس محمد سعد الأكلبي — جميع الحقوق محفوظة",
+        copiedMsg: "تم النسخ إلى الحافظة بنجاح",
+        experiences: [
+          {
+            cats: ["holysites", "leadership"],
+            role: "مهندس تخطيط أول وقائد فريق المشروع",
+            org: "مشاريع المشاعر المقدسة — وزارة الحج والعمرة",
+            tag: "قيادة وإشراف هندسي",
+            bullets: [
+              "قيادة والإشراف المباشر على الفريق الهندسي وإدارة العمليات اليومية لتنفيذ المشروع.",
+              "الإشراف على الأنشطة الفنية واعتماد الحلول الهندسية بما يضمن أعلى معايير الجودة.",
+              "التنسيق المباشر مع أصحاب المصلحة في وزارة الحج والعمرة لضمان الامتثال والتسليم في الوقت المحدد.",
+              "متابعة مؤشرات الأداء وتقدم الأعمال وضبط جودة المخرجات."
+            ]
+          },
+          {
+            cats: ["holysites", "urban"],
+            role: "مهندس تخطيط عمراني وإقليمي",
+            org: "شركة يوروكونسلت للاستشارات الهندسية (Euroconsult)",
+            tag: "مكة المكرمة والمشاعر المقدسة",
+            bullets: [
+              "مشروع تحسين وتطوير ساحات النزول في مشعر مزدلفة (المراحل 1، 2، 3).",
+              "مشروع تطوير منظومة النقل في المشاعر المقدسة (الحافلات الترددية).",
+              "مشروع تقديم الدعم الهندسي والفني للإدارة العامة لشؤون المشاعر المقدسة.",
+              "مشروع تطوير المرافق العامة ورفع كفاءتها في مشعر منى."
+            ],
+            roles: ["مدير مشاريع", "مساعد مدير", "التصميم والتخطيط", "تحليل بيانات GIS", "منسق مشاريع", "منسق أصحاب المصلحة"]
+          },
+          {
+            cats: ["leadership"],
+            role: "أخصائي أول تطوير أعمال (Senior Business Development)",
+            org: "شركة يوروكونسلت للاستشارات الهندسية (Euroconsult)",
+            tag: "القطاع الحكومي والخاص",
+            bullets: [
+              "تحديد وتطوير فرص المشاريع الهندسية والبنية التحتية في القطاعين الحكومي والخاص.",
+              "بناء وإدامة علاقات استراتيجية مع الجهات الحكومية وأصحاب المصلحة والجهات التنظيمية لاستخراج التراخيص والموافقات.",
+              "رصد وتقييم المنافسات والمناقصات الحكومية والتنسيق مع الفرق الهندسية لإعداد العروض الفنية والمالية.",
+              "دعم مفاوضات العقود وترسية المشاريع وتتبع مؤشرات أداء تطوير الأعمال ورفع التقارير الإدارية."
+            ]
+          },
+          {
+            cats: ["holysites"],
+            role: "مهندس تخطيط وأخصائي إدارة حشود (عمل موسمي)",
+            org: "شركة كدانة للتنمية والتطوير — النقل وإدارة الحشود",
+            tag: "مواسم حج 1442هـ – 1447هـ",
+            bullets: [
+              "إعداد ومتابعة خطط وجداول التشغيل والنقل وإدارة الحشود على مدار 6 مواسم حج متتالية.",
+              "تحليل حركة الحشود وتدفق المشاة لرفع الكفاءة التشغيلية وضمان سلامة ضيوف الرحمن.",
+              "متابعة العمليات الميدانية ورصد نقاط الاختناق المحتملة والتنسيق الفوري مع الفرق المعنية لضمان انسيابية الحركة."
+            ]
+          },
+          {
+            cats: ["leadership", "urban"],
+            role: "مدير عام ومدير مشاريع",
+            org: "مكتب علي عبدالله الأحمدي وشريكه للاستشارات الهندسية",
+            tag: "إدارة فرع هندسي",
+            bullets: [
+              "الإدارة العامة للأعمال الإدارية والفنية لفرع الشركة والإشراف على جودة المخرجات.",
+              "المشاركة في الأعمال المساحية، وإعداد الكروكيات التنظيمية والمخططات المعمارية.",
+              "إدارة إجراءات إصدار رخص البناء والأعمال التخطيطية وإصدار محاضر تسليم المخططات."
+            ]
+          },
+          {
+            cats: ["urban", "holysites"],
+            role: "مهندس تخطيط عمراني وإقليمي",
+            org: "مكتب ياسر العقبي للاستشارات الهندسية — جدة",
+            tag: "جدة ومكة والطائف",
+            bullets: [
+              "المشاركة في مشروع مسح وتخطيط وتحسين المشهد الحضري لمدينة جدة مع أمانة جدة (مدينتي 2020)، بما يشمل الرقابة الميدانية وبناء قواعد البيانات والخرائط الرقمية (GIS) ومتابعة البلديات الفرعية.",
+              "المشاركة في مشروع دراسة وتطوير وتصميم نظام الإرشاد والتوجيه بالمشاعر المقدسة مع الهيئة الملكية لمدينة مكة المكرمة والمشاعر المقدسة وهيئة تطوير منطقة مكة (رسومات هندسية وتصاميم 3D).",
+              "العمل كمدير مشروع لتقديم الخدمات الاستشارية وإعداد المواصفات الفنية لمشروع الرفع المساحي لكامل منطقة المحور السياحي (الهدا / الشفا)."
+            ]
+          }
+        ],
+        projects: [
+          {
+            cat: "المشاعر المقدسة",
+            title: "تحسين وتطوير ساحات النزول بمشعر مزدلفة (1، 2، 3)",
+            desc: "تخطيط وتطوير البنية المكانية لساحات النزول لتعزيز الطاقة الاستيعابية وسلاسة التفويج.",
+            client: "يوروكونسلت للاستشارات الهندسية"
+          },
+          {
+            cat: "تخطيط النقل",
+            title: "تطوير منظومة النقل في المشاعر المقدسة (النقل الترددي)",
+            desc: "تخطيط المسارات ودعم الكفاءة التشغيلية لمنظومة الحافلات الترددية خلال مواسم الحج.",
+            client: "المشاعر المقدسة — مكة المكرمة"
+          },
+          {
+            cat: "المرافق والبنية التحتية",
+            title: "تطوير المرافق العامة ورفع كفاءتها في مشعر منى",
+            desc: "الدعم الهندسي وتحليل البيانات المكانية (GIS) وتنسيق الجهات المعنية لتطوير المرافق.",
+            client: "الإدارة العامة لشؤون المشاعر المقدسة"
+          },
+          {
+            cat: "إدارة الحشود",
+            title: "التشغيل وإدارة الحشود لمواسم الحج (1442هـ – 1447هـ)",
+            desc: "تحليل تدفقات المشاة، إعداد الخطط التشغيلية، ومعالجة نقاط الاختناق ميدانياً على مدار 6 مواسم.",
+            client: "شركة كدانة للتنمية والتطوير"
+          },
+          {
+            cat: "التخطيط الحضري",
+            title: "تحسين المشهد الحضري لمدينة جدة (مدينتي 2020)",
+            desc: "الرفع المساحي، رصد التشوهات والمخالفات ميدانياً، وبناء خرائط وقواعد بيانات GIS.",
+            client: "أمانة محافظة جدة"
+          },
+          {
+            cat: "التصميم والإرشاد",
+            title: "نظام الإرشاد والتوجيه بالمشاعر & محور (الهدا / الشفا)",
+            desc: "تصاميم هندسية وثلاثية الأبعاد لنظام التوجيه بالمشاعر، وإدارة المواصفات المساحية لمحور الهدا والشفا.",
+            client: "الهيئة الملكية لمدينة مكة وهيئة تطوير المنطقة"
+          }
+        ],
+        skills: [
+          {
+            title: "نظم المعلومات الجغرافية والتصميم الهندسي",
+            items: ["ArcGIS Pro", "AutoCAD", "SketchUp", "Lumion", "Adobe Photoshop", "Adobe Illustrator"]
+          },
+          {
+            title: "إدارة المشاريع وتحليل البيانات",
+            items: ["MS Project", "Power BI", "MS Visio", "MS Excel", "MS Word", "MS PowerPoint"]
+          },
+          {
+            title: "القيادة والتفكير الاستراتيجي",
+            items: ["إدارة فرق العمل", "التفكير الاستراتيجي", "التفكير النقدي", "حل المشكلات"]
+          },
+          {
+            title: "التواصل والتطوير المستمر",
+            items: ["مهارات العرض والإلقاء", "العمل الجماعي", "المرونة والتكيف", "التطوير الذاتي المستمر"]
+          }
+        ],
+        eduBlocks: [
+          {
+            title: "المؤهل الأكاديمي والشهادات الاحترافية",
+            items: [
+              { name: "بكالوريوس التخطيط العمراني والإقليمي", org: "كلية العمارة والتخطيط — جامعة الملك عبدالعزيز" },
+              { name: "شهادة إدارة المشاريع الاحترافية (PMP)", org: "Project Management Professional" },
+              { name: "شهادة السلامة والصحة المهنية (OSHA)", org: "كلية الهندسة والعمارة الإسلامية — جامعة أم القرى | 2019" },
+              { name: "المدن الذكية والتخطيط العمراني المستدام", org: "شركة دار الرياض" },
+              { name: "إدارة المشاريع الذكية", org: "جامعة الملك عبدالعزيز" }
+            ]
+          },
+          {
+            title: "التدريب التعاوني (COOP Training)",
+            items: [
+              { name: "تدريب تعاوني (شهران — 2018)", org: "شركة الإدريسي للتقييم العقاري — جدة، المملكة العربية السعودية" },
+              { name: "تدريب تعاوني (شهران — 2017)", org: "مكتب ياسر العقبي للاستشارات الهندسية — جدة، المملكة العربية السعودية" },
+              { name: "تدريب تعاوني (شهران — 2016)", org: "هيئة تطوير مكة المكرمة والمشاعر المقدسة — مكة المكرمة" }
+            ]
+          }
+        ]
+      },
+
+      en: {
+        brandName: "Eng. Mohamed Alaklabi",
+        brandSub: "Urban Planning & Project Leadership",
+        navHome: "Home",
+        navExp: "Experience",
+        navProj: "Key Projects",
+        navSkills: "Skills",
+        navEdu: "Education",
+        navContact: "Contact",
+        heroName: "Eng. Mohamed Saad Alaklabi",
+        heroRole: "Urban & Regional Planning Engineer | Project Management & GIS Specialist",
+        heroDesc: "Results-driven Urban and Regional Planning Engineer passionate about designing and delivering landmark projects aligned with Saudi Vision 2030. Proven expertise across urban design, GIS spatial analysis, transportation planning, Holy Sites crowd management, business development, and multidisciplinary team leadership.",
+        ctaContact: "Get in Touch",
+        ctaProjects: "Explore Projects",
+        badge1: "PMP Certified",
+        badge2: "Holy Sites Development",
+        badge3: "GIS & Transportation Planning",
+        portraitName: "Eng. Mohamed Alaklabi",
+        portraitRole: "Urban & Regional Planning",
+        ksaTag: "Saudi Arabia",
+        stat1: "Hajj Seasons in Crowd Management",
+        stat2: "Major Strategic Engineering Projects",
+        stat3: "Senior Planning & Leadership Roles",
+        stat4: "Project Management Certification",
+        expEyebrow: "Career Trajectory",
+        expTitle: "Professional Experience",
+        expSub: "A comprehensive track record bridging field operations, Holy Sites urban development, and engineering business growth.",
+        fltAll: "All Roles",
+        fltHoly: "Holy Sites & Hajj",
+        fltLead: "Leadership & BD",
+        fltUrban: "Urban & Municipal",
+        projEyebrow: "Portfolio Highlights",
+        projTitle: "Flagship Strategic Projects",
+        projSub: "Selected national infrastructure and urban planning initiatives delivered across Makkah, Holy Sites, Jeddah, and Taif.",
+        skillsEyebrow: "Core Capabilities",
+        skillsTitle: "Technical & Executive Skills",
+        eduEyebrow: "Credentials",
+        eduTitle: "Education, Certifications & Training",
+        contactTitle: "Connect & Collaborate",
+        contactDesc: "Available for senior leadership opportunities, engineering consultancy, urban planning projects, and strategic partnerships across Saudi Arabia.",
+        lblPhone: "Mobile Number",
+        lblEmail: "Email Address",
+        lblLocation: "Location",
+        valLocation: "Saudi Arabia",
+        lblLanguages: "Languages",
+        valLanguages: "Arabic | English",
+        btnCopy: "Copy Number",
+        btnCopyEmail: "Copy Email",
+        btnWhatsapp: "WhatsApp Direct",
+        btnSendMail: "Send Email",
+        btnCall: "Call Now",
+        footerCopy: "© 2026 Eng. Mohamed Saad Alaklabi — All Rights Reserved",
+        copiedMsg: "Copied to clipboard successfully",
+        experiences: [
+          {
+            cats: ["holysites", "leadership"],
+            role: "Senior Planning Engineer & Project Team Leader",
+            org: "Holy Sites Projects — Ministry of Hajj and Umrah Coordination",
+            tag: "Engineering Leadership",
+            bullets: [
+              "Led and supervised multidisciplinary engineering teams, managing daily operations and technical deliverables.",
+              "Oversaw technical activities and engineering solutions while monitoring project progress, quality, and performance.",
+              "Coordinated directly with Ministry of Hajj and Umrah stakeholders to ensure full compliance and on-time delivery."
+            ]
+          },
+          {
+            cats: ["holysites", "urban"],
+            role: "Urban and Regional Planning Engineer",
+            org: "Euroconsult Engineering Consultancy",
+            tag: "Makkah & Holy Sites",
+            bullets: [
+              "Improvement and Development of Landing Yards Project in Muzdalifah (Phases 1, 2, and 3).",
+              "Development of the Transportation System in the Holy Sites (Shuttle Bus Program).",
+              "Engineering and Technical Support for the General Administration of Holy Sites Affairs.",
+              "Public Facilities Development and Efficiency Enhancement Project in Mina."
+            ],
+            roles: ["Projects Manager", "Assistant Manager", "Design & Planning", "GIS Data Analysis", "Projects Coordinator", "Stakeholder Coordinator"]
+          },
+          {
+            cats: ["leadership"],
+            role: "Senior Business Development",
+            org: "Euroconsult Engineering Consultancy",
+            tag: "Government & Private Sectors",
+            bullets: [
+              "Identified and developed engineering and infrastructure project opportunities across government and private sectors.",
+              "Built and maintained relationships with government entities, stakeholders, and regulatory authorities for permits and approvals.",
+              "Monitored and evaluated government tenders, coordinating with engineering teams to prepare technical and commercial proposals.",
+              "Supported contract negotiations, project awards, KPI tracking, and executive management reporting."
+            ]
+          },
+          {
+            cats: ["holysites"],
+            role: "Planning Engineer & Crowd Management Specialist (Seasonal)",
+            org: "Kidana Development Company — Transportation & Crowd Management",
+            tag: "Hajj Seasons 1442H – 1447H",
+            bullets: [
+              "Developed and monitored project schedules, transportation plans, and crowd management strategies across 6 consecutive Hajj seasons.",
+              "Analyzed crowd movement and pedestrian flow to support operational efficiency and pilgrim safety.",
+              "Monitored on-site operations, identified potential bottlenecks, and coordinated with relevant teams for smooth movement."
+            ]
+          },
+          {
+            cats: ["leadership", "urban"],
+            role: "Projects & General Manager",
+            org: "Ali Abdullah Al-Ahmadi & Partner for Engineering Consulting",
+            tag: "Branch Management",
+            bullets: [
+              "Directed administrative and technical operations for the company branch.",
+              "Participated in land surveying, site sketch (Kroki) preparation, and architectural plan development.",
+              "Managed building permit issuance, urban planning workflows, and official plan delivery minutes."
+            ]
+          },
+          {
+            cats: ["urban", "holysites"],
+            role: "Urban and Regional Planning Engineer",
+            org: "Yasser Al-Aoqabi Office for Engineering Consultations — Jeddah",
+            tag: "Jeddah, Makkah & Taif",
+            bullets: [
+              "Jeddah Urban Landscape Survey, Planning & Improvement Project (Madinaty 2020) with Jeddah Municipality: field violation monitoring, GIS digital mapping, spatial databases, and sub-municipality tracking.",
+              "Guidance and Wayfinding System Study & Design in the Holy Sites with the Royal Commission for Makkah City and Holy Sites & Makkah Region Development Authority (drawings, reports, 3D designs).",
+              "Served as Project Manager providing consulting services and technical specifications for the surveying project of the Al-Hada / Al-Shifa Tourist Axis."
+            ]
+          }
+        ],
+        projects: [
+          {
+            cat: "Holy Sites",
+            title: "Muzdalifah Landing Yards Development (Phases 1, 2 & 3)",
+            desc: "Spatial planning and infrastructure enhancement to improve pilgrim reception capacity and operational flow.",
+            client: "Euroconsult Engineering Consultancy"
+          },
+          {
+            cat: "Transportation",
+            title: "Holy Sites Shuttle Bus Transportation System",
+            desc: "Transportation network planning and stakeholder coordination for high-volume Hajj transit corridors.",
+            client: "Holy Sites — Makkah"
+          },
+          {
+            cat: "Public Facilities",
+            title: "Mina Public Facilities Efficiency Enhancement",
+            desc: "Engineering support, GIS spatial data analysis, and multi-agency coordination across Mina.",
+            client: "General Administration of Holy Sites Affairs"
+          },
+          {
+            cat: "Crowd Management",
+            title: "Hajj Crowd & Mobility Operations (1442H – 1447H)",
+            desc: "Pedestrian flow analysis, real-time bottleneck mitigation, and crowd safety planning across 6 Hajj seasons.",
+            client: "Kidana Development Company"
+          },
+          {
+            cat: "Urban Planning",
+            title: "Jeddah Urban Landscape Improvement (Madinaty 2020)",
+            desc: "Field surveying, violation monitoring, GIS database creation, and sub-municipality progress tracking.",
+            client: "Jeddah Municipality"
+          },
+          {
+            cat: "Wayfinding & Surveying",
+            title: "Holy Sites Wayfinding System & Al-Hada / Al-Shifa Axis",
+            desc: "3D design and engineering drawings for Holy Sites guidance, plus surveying specs for the Al-Hada/Al-Shifa tourist axis.",
+            client: "RCMC & Makkah Region Development Authority"
+          }
+        ],
+        skills: [
+          {
+            title: "GIS, CAD & 3D Design",
+            items: ["ArcGIS Pro", "AutoCAD", "SketchUp", "Lumion", "Adobe Photoshop", "Adobe Illustrator"]
+          },
+          {
+            title: "Project Management & Analytics",
+            items: ["MS Project", "Power BI", "MS Visio", "MS Excel", "MS Word", "MS PowerPoint"]
+          },
+          {
+            title: "Leadership & Strategic Core",
+            items: ["Team Management", "Strategic Thinking", "Critical Thinking", "Problem Solving"]
+          },
+          {
+            title: "Communication & Growth",
+            items: ["Presentation Skills", "Teamwork", "Adaptability & Flexibility", "Self-Development"]
+          }
+        ],
+        eduBlocks: [
+          {
+            title: "Education & Professional Certifications",
+            items: [
+              { name: "Bachelor of Urban and Regional Planning", org: "College of Architecture and Planning, King Abdulaziz University" },
+              { name: "Project Management Professional (PMP)", org: "Professional Certification" },
+              { name: "OSHA Certificate", org: "College of Engineering & Islamic Architecture, Umm Al-Qura University | 2019" },
+              { name: "Smart Cities and Sustainable Urban Planning", org: "Dar Al Riyadh Company" },
+              { name: "Smart Project Management", org: "King Abdulaziz University" }
+            ]
+          },
+          {
+            title: "Cooperative Training (COOP)",
+            items: [
+              { name: "COOP Training (2 Months — 2018)", org: "Al-Idrisi Real Estate Appraisal Company, Jeddah, Saudi Arabia" },
+              { name: "COOP Training (2 Months — 2017)", org: "Yasser Al-Aoqabi Engineering Consulting Office, Jeddah, Saudi Arabia" },
+              { name: "COOP Training (2 Months — 2016)", org: "Makkah and Holy Sites Development Authority, Makkah, Saudi Arabia" }
+            ]
+          }
+        ]
+      }
+    };
+
+    let currentLang = "ar";
+    let currentFilter = "all";
+
+    /* ==================== THEME TOGGLE (DAY / NIGHT) ==================== */
+    const themeToggle = document.getElementById("themeToggle");
+    const themeIconSun = document.getElementById("themeIconSun");
+    const themeIconMoon = document.getElementById("themeIconMoon");
+
+    function applyTheme(theme) {
+      document.documentElement.setAttribute("data-theme", theme);
+      if (theme === "light") {
+        themeIconSun.style.display = "none";
+        themeIconMoon.style.display = "block";
+      } else {
+        themeIconSun.style.display = "block";
+        themeIconMoon.style.display = "none";
+      }
+      try { localStorage.setItem("ma_portfolio_theme", theme); } catch (e) {}
+    }
+
+    const savedTheme = (() => {
+      try { return localStorage.getItem("ma_portfolio_theme"); } catch (e) { return null; }
+    })();
+    applyTheme(savedTheme === "light" ? "light" : "dark");
+
+    themeToggle.addEventListener("click", () => {
+      const current = document.documentElement.getAttribute("data-theme");
+      applyTheme(current === "dark" ? "light" : "dark");
+    });
+
+    /* ==================== DYNAMIC CONTENT RENDER ==================== */
+    function renderDynamicContent() {
+      const t = DATA[currentLang];
+
+      document.querySelectorAll("[data-i18n]").forEach(el => {
+        const key = el.getAttribute("data-i18n");
+        if (t[key]) el.textContent = t[key];
+      });
+
+      const expContainer = document.getElementById("experienceList");
+      expContainer.innerHTML = t.experiences.map(exp => {
+        const hiddenClass = (currentFilter === "all" || exp.cats.includes(currentFilter)) ? "" : "hidden-item";
+        const rolesHtml = exp.roles
+          ? `<div class="exp-roles-strip">${exp.roles.map(r => `<span class="role-chip">${r}</span>`).join("")}</div>`
+          : "";
+        return `
+          <article class="exp-card ${hiddenClass}" data-cats="${exp.cats.join(',')}">
+            <div class="exp-top">
+              <div>
+                <h3 class="exp-role">${exp.role}</h3>
+                <div class="exp-org">${exp.org}</div>
+              </div>
+              <span class="exp-tag">${exp.tag}</span>
+            </div>
+            <ul class="exp-list">
+              ${exp.bullets.map(b => `<li>${b}</li>`).join("")}
+            </ul>
+            ${rolesHtml}
+          </article>
+        `;
+      }).join("");
+
+      const projContainer = document.getElementById("projectsGrid");
+      projContainer.innerHTML = t.projects.map(p => `
+        <article class="project-card">
+          <div>
+            <div class="project-cat">${p.cat}</div>
+            <h3 class="project-title">${p.title}</h3>
+            <p class="project-desc">${p.desc}</p>
+          </div>
+          <div class="project-footer">${p.client}</div>
+        </article>
+      `).join("");
+
+      const skillsContainer = document.getElementById("skillsGrid");
+      skillsContainer.innerHTML = t.skills.map(s => `
+        <div class="skill-box">
+          <h3 class="skill-box-title">${s.title}</h3>
+          <div class="skill-tags">
+            ${s.items.map(item => `<span class="skill-tag">${item}</span>`).join("")}
+          </div>
+        </div>
+      `).join("");
+
+      const eduContainer = document.getElementById("eduGrid");
+      eduContainer.innerHTML = t.eduBlocks.map(block => `
+        <div class="edu-card">
+          <h3 class="edu-card-title">${block.title}</h3>
+          ${block.items.map(item => `
+            <div class="edu-item">
+              <div class="edu-item-name">${item.name}</div>
+              <div class="edu-item-org">${item.org}</div>
+            </div>
+          `).join("")}
+        </div>
+      `).join("");
+    }
+
+    // Language Switcher
+    const langToggle = document.getElementById("langToggle");
+    langToggle.addEventListener("click", () => {
+      currentLang = currentLang === "ar" ? "en" : "ar";
+      document.documentElement.lang = currentLang;
+      document.documentElement.dir = currentLang === "ar" ? "rtl" : "ltr";
+      langToggle.textContent = currentLang === "ar" ? "English" : "العربية";
+      document.title = currentLang === "ar"
+        ? "م. محمد سعد الأكلبي | مهندس تخطيط عمراني وإقليمي"
+        : "Eng. Mohamed Saad Alaklabi | Urban & Regional Planning Engineer";
+      renderDynamicContent();
+    });
+
+    // Experience Filtering
+    document.querySelectorAll(".filter-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".filter-btn").forEach(b => b.classList.remove("active"));
+        btn.classList.add("active");
+        currentFilter = btn.getAttribute("data-filter");
+        document.querySelectorAll(".exp-card").forEach(card => {
+          const cats = card.getAttribute("data-cats").split(",");
+          if (currentFilter === "all" || cats.includes(currentFilter)) {
+            card.classList.remove("hidden-item");
+          } else {
+            card.classList.add("hidden-item");
+          }
+        });
+      });
+    });
+
+    // Mobile Menu
+    const mobileToggle = document.getElementById("mobileToggle");
+    const navLinks = document.getElementById("navLinks");
+    mobileToggle.addEventListener("click", () => navLinks.classList.toggle("open"));
+    navLinks.querySelectorAll("a").forEach(link => {
+      link.addEventListener("click", () => navLinks.classList.remove("open"));
+    });
+
+    // Scroll Effects
+    const navbar = document.getElementById("navbar");
+    const scrollProgress = document.getElementById("scrollProgress");
+    const backTop = document.getElementById("backTop");
+    const sections = document.querySelectorAll("section[id]");
+
+    window.addEventListener("scroll", () => {
+      const scrollY = window.scrollY;
+      const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+      const pct = docHeight > 0 ? (scrollY / docHeight) * 100 : 0;
+      scrollProgress.style.width = pct + "%";
+
+      navbar.classList.toggle("scrolled", scrollY > 40);
+      backTop.classList.toggle("visible", scrollY > 420);
+
+      sections.forEach(sec => {
+        const top = sec.offsetTop - 130;
+        const height = sec.offsetHeight;
+        const id = sec.getAttribute("id");
+        if (scrollY >= top && scrollY < top + height) {
+          document.querySelectorAll(".nav-links a").forEach(a => {
+            a.classList.toggle("active", a.getAttribute("href") === "#" + id);
+          });
+        }
+      });
+    });
+
+    backTop.addEventListener("click", () => window.scrollTo({ top: 0, behavior: "smooth" }));
+
+    // Reveal Observer + Animated Stat Counters
+    let countersStarted = false;
+    const revealObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("visible");
+          if (entry.target.classList.contains("stat-card") && !countersStarted) {
+            countersStarted = true;
+            animateCounters();
+          }
+        }
+      });
+    }, { threshold: 0.12 });
+
+    document.querySelectorAll(".reveal").forEach(el => revealObserver.observe(el));
+
+    function animateCounters() {
+      document.querySelectorAll(".stat-num[data-count]").forEach(el => {
+        const target = parseInt(el.getAttribute("data-count"), 10);
+        const suffix = el.getAttribute("data-suffix") || "";
+        let current = 0;
+        const step = Math.max(1, Math.ceil(target / 24));
+        const timer = setInterval(() => {
+          current += step;
+          if (current >= target) {
+            el.textContent = target + suffix;
+            clearInterval(timer);
+          } else {
+            el.textContent = current + suffix;
+          }
+        }, 45);
+      });
+    }
+
+    // Copy to Clipboard + Toast
+    function copyText(text) {
+      navigator.clipboard.writeText(text).then(() => {
+        const toast = document.getElementById("toast");
+        toast.textContent = DATA[currentLang].copiedMsg + " (" + text + ")";
+        toast.classList.add("show");
+        setTimeout(() => toast.classList.remove("show"), 2600);
+      });
+    }
+
+    renderDynamicContent();
+  </script>
+</body>
+</html>
